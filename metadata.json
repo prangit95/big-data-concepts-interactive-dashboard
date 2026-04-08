@@ -1,0 +1,5 @@
+{
+  "name": "Big Data Concepts Interactive Dashboard",
+  "description": "An interactive educational dashboard exploring core Big Data concepts like the 5 Vs, MapReduce, HDFS, and real-time processing using high-end visualizations.",
+  "requestFramePermissions": []
+}
